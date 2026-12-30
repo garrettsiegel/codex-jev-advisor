@@ -35,3 +35,5 @@ Checks can add a short delay. If Jev or your settings are unavailable, work cont
 
 - **No checks?** Review hook trust. For `unavailable`, run `python3 install.py --check` for one paid test. Replace a saved key with `python3 install.py --new-key`.
 - **Remove** — Run `python3 install.py --uninstall` from the original folder and restart Codex. This removes the advisor and its local data and keeps other hooks intact.
+
+Built by [Garrett Siegel](https://garrettsiegel.com/).
